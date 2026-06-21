@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>竞技宝 · 资料索引及信息整理页</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f8f6f0;
+      font-family: 'Segoe UI', 'PingFang SC', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.7;
+      color: #2e2b28;
+      padding: 2rem 1.2rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fffcf8;
+      padding: 2.4rem 2rem;
+      border-radius: 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+    }
+
+    .hero {
+      margin-bottom: 2.6rem;
+      border-left: 6px solid #b8a58e;
+      padding-left: 1.6rem;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      color: #3a322c;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero .sub {
+      font-size: 1rem;
+      color: #6b625b;
+      background: #f0ebe3;
+      display: inline-block;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin: 2rem 0 1rem 0;
+      border-bottom: 1px solid #e2d9cf;
+      padding-bottom: 0.4rem;
+      color: #3f3730;
+    }
+
+    .highlight-box {
+      background: #f4efe7;
+      padding: 1.2rem 1.6rem;
+      border-radius: 18px;
+      margin: 1.4rem 0;
+      border-left: 4px solid #b8a58e;
+      font-size: 0.95rem;
+    }
+
+    .adv-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin: 1.8rem 0;
+    }
+
+    .adv-item {
+      background: white;
+      padding: 1.2rem 1.2rem 1.4rem 1.2rem;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      border: 1px solid #eae3db;
+    }
+
+    .adv-item strong {
+      display: block;
+      font-weight: 600;
+      color: #4f443b;
+      margin-bottom: 0.2rem;
+    }
+
+    .adv-item p {
+      font-size: 0.9rem;
+      color: #4e4640;
+    }
+
+    .faq-entry {
+      background: #fcf9f4;
+      border-radius: 16px;
+      padding: 0.8rem 1.2rem;
+      margin: 1rem 0;
+      border: 1px solid #e6dcd2;
+    }
+
+    .faq-entry .q {
+      font-weight: 600;
+      color: #3f3730;
+      margin-bottom: 0.2rem;
+    }
+
+    .faq-entry .a {
+      font-size: 0.92rem;
+      color: #4d443d;
+    }
+
+    .footnote {
+      margin-top: 2.6rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid #e2d9cf;
+      font-size: 0.9rem;
+      color: #5b5249;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+
+    .footnote a {
+      color: #4f443b;
+      text-decoration: none;
+      border-bottom: 1px dotted #b8a58e;
+    }
+
+    .footnote a:hover {
+      border-bottom: 1px solid #7a6b5d;
+    }
+
+    .extra-links {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .extra-links a {
+      color: #5b5249;
+      font-size: 0.88rem;
+      text-decoration: none;
+      border-bottom: 1px dotted #ccc3b7;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1rem;
+      }
+
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+
+      .adv-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footnote {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>竞技宝 · 资料整理与索引</h1>
+      <div class="sub">信息汇总 · 结构说明 · 通用参考</div>
+    </div>
+
+    <p style="margin-bottom: 1.2rem;">
+      本页围绕平台相关的基础信息进行整理，以方便浏览者从资料查阅的角度快速了解整体结构。以下内容均基于公开可参考的材料进行归纳，不构成任何操作建议或承诺。
+    </p>
+
+    <div class="highlight-box">
+      <strong>📋 页面定位说明</strong><br>
+      此页面为索引性质的内容汇总，不包含注册、下载或跳转引导。如需进一步了解平台服务，可参考官方资料站：<a href="https://cn-portal-jjb.com" style="text-decoration: underline; color: #3f3730; border-bottom: 1px dotted #b8a58e;">竞技宝</a>。
+    </div>
+
+    <h2 class="section-title">基本功能与信息构成</h2>
+    <p>根据已有资料整理，平台通常涵盖以下模块：账户体系、常用功能入口、数据概览、内容分类与设置。信息架构以清晰、层级分明为特点，便于使用者根据自身需求快速定位。</p>
+
+    <div class="adv-grid">
+      <div class="adv-item">
+        <strong>📁 资料分类</strong>
+        <p>常见条目按类别整理，包含基础信息、操作指引、常见问题与更新说明，各板块之间互有索引，方便交叉查阅。</p>
+      </div>
+      <div class="adv-item">
+        <strong>🔍 信息检索</strong>
+        <p>支持通过关键词或分类筛选进行内容定位，整体结构偏向通用型知识库布局，减少重复查找的成本。</p>
+      </div>
+      <div class="adv-item">
+        <strong>📌 条目注释</strong>
+        <p>部分内容附带简要备注或参考来源，帮助理解上下文。注释以引文或说明框形式呈现，与正文区分。</p>
+      </div>
+      <div class="adv-item">
+        <strong>⚙️ 结构更新</strong>
+        <p>内容根据平台迭代周期进行补充或修正，页面会标注最近整理日期，保持信息时效性。</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">使用场景简述</h2>
+    <p>以下列举几种常见的资料使用方式，供浏览者参考：</p>
+    <ul style="margin: 0.8rem 0 1.2rem 2rem; color: #3f3730;">
+      <li>初次了解平台功能时，可通览分类标题与说明，建立整体认知；</li>
+      <li>遇到具体疑问时，可借助索引查找对应条目的详细说明；</li>
+      <li>需要对比或引用信息时，可参考条目中的备注与参考链接。</li>
+    </ul>
+
+    <h2 class="section-title">FAQ 摘要</h2>
+    <div class="faq-entry">
+      <div class="q">问：这里能找到所有功能的操作步骤吗？</div>
+      <div class="a">本页为索引与摘要类整理，部分操作指引会以概要形式列出，详细步骤建议参考对应条目的完整说明。</div>
+    </div>
+    <div class="faq-entry">
+      <div class="q">问：资料多久更新一次？</div>
+      <div class="a">整理周期不固定，通常随平台公开信息的变化而更新。重要变动会标注在条目备注中。</div>
+    </div>
+    <div class="faq-entry">
+      <div class="q">问：内容是否涵盖所有功能？</div>
+      <div class="a">以常见与通用内容为主，不保证覆盖全部细节。如有未收录的内容，可通过官方资料站进一步了解。</div>
+    </div>
+
+    <div class="footnote">
+      <span>资料整理 · 仅供信息参考</span>
+      <span class="extra-links">
+        <a href="https://cn-portal-jjb.com">竞技宝</a>
+        <a href="#">索引结构</a>
+        <a href="#">内容说明</a>
+      </span>
+    </div>
+  </div>
+</body>
+</html>
